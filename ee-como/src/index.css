@@ -1,0 +1,242 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+body::-webkit-scrollbar {
+  width: 0;
+}
+
+/* animation */
+
+@keyframes welcome {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeinslide {
+  0% {
+    opacity: 0;
+    transform: translateX(-300px  );
+  }
+  40%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollLoop {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.homepage {
+  animation: welcome 1s linear;
+}
+
+.Feature-List {
+  animation: fadeinslide 1s linear;
+  animation-timeline: view();
+}
+
+.infor-track {
+  display: flex;
+  width: max-content;
+  animation: scrollLoop 12s linear infinite;
+}
+
+.shop-btn {
+  cursor: pointer;
+  animation: float 2s infinite linear;
+}
+
+.menuitmes {
+  padding: 5px;
+}
+
+.menuitmes li , .dropdown button{
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 30px;
+  box-shadow: 1px 1px 10px rgba(128, 128, 128, 0.26);
+  background-color: #ffffff6e;
+  cursor: pointer;
+  transition: all ease-in-out 0.15s;
+}
+
+.menuitmes li:hover, .dropdown button:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown a {
+  display: block;
+  color: #000;
+  text-align: none;
+  padding: 10px 15px;
+}
+
+.dropdown .content {
+  position: absolute;
+  top: 70px;
+  min-width: 200px;
+  background: white;
+  box-shadow: 1px 1px 10px rgba(128,128,128,0.26);
+  border-radius: 10px;
+  display: none;
+}
+
+
+.dropdown .content.show {
+  display: block;
+}
+
+
+.dropdown:hover .content {
+  display: block;
+  animation: fadein ease-in 0.15s;
+}
+
+.dropdown a:hover {
+  background-color: rgba(199, 199, 199, 0.116);
+  cursor: pointer;
+  transition: all ease-in-out 0.30s;
+}
+
+.account div {
+  background-image: url(./assets/icons/photo_2025-12-28_19-15-15.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.account img{
+  width: 20px;
+  cursor: pointer;
+}
+
+.account img:hover {
+  scale: 1.1;
+}
+.section1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.section1 img{
+  width: 200px;
+}
+
+/* Text Styles */ 
+
+.first-sentence {
+  font-family: "Inter", sans-serif;
+  color: #572c15;
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 200px;
+  font-weight: 500;
+  height: 40px;
+  margin-top: 20px;
+}
+
+.second-sentence {
+  height: 70px;
+  font-size: 50px;
+  font-weight: bold;
+  color: #572c15;
+  display: flex;
+  justify-content: center;
+  padding-right: 60px;
+  font-family: 'Inter';
+}
+
+.third-sentence {
+  height: 70px;
+  font-size: 43px;
+  font-weight: bold;
+  color: green;
+  display: flex;
+  padding-right: 5px;
+  justify-content: center;
+  font-family: 'Inter';
+  margin-top: -20px;
+}
+
+.fourth-sentence {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: gray;
+  display: flex;
+  font-size: 17px;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  margin-left: 200px;
+  margin-top: 10px;
+  line-height: 30px;
+}
+
+.aligment li{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.aligment li p {
+  color: black;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.aligment li span {
+  margin-top: 5px;
+  color: gray;
+  font-size: 12px;
+}
+
+.aligment li img {
+  width: 30px;
+  margin-bottom: 10px;
+}
